@@ -27,6 +27,12 @@ jobs:
       - run: npm run typecheck
       - run: npm run build
       - run: npm test
+      - name: Install and import the published layout
+        run: |
+          package=$(npm pack --silent --pack-destination "$RUNNER_TEMP")
+          cd "$RUNNER_TEMP"
+          npm install --ignore-scripts "./$package"
+          node --input-type=module -e 'import { createInboxFoundOpenAITools } from "inboxfound-ai-tools/openai-agents"'
 
   python:
     name: Python (${{ matrix.python }})
@@ -41,3 +47,11 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: python -m pip install --upgrade pip pytest
       - run: PYTHONPATH=python pytest -v python/tests
+      - name: Build from source distribution and import outside the checkout
+        run: |
+          python -m pip install build twine
+          python -m build python
+          python -m twine check python/dist/*
+          python -m pip install python/dist/*.whl
+          cd "$RUNNER_TEMP"
+          python -c 'from inboxfound_ai_tools import get_responses_tools; assert len(get_responses_tools()) == 4'

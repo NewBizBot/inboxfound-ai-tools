@@ -48,20 +48,19 @@ Every TypeScript and Python adapter exposes the same 4 canonical, LLM-ergonomic 
 
 ## Installation
 
-Install the SDK and this tool pack directly from GitHub (npm/PyPI v1.0.0 publishing coming next):
+Install both the SDK and the matching adapters in your project. These versioned packages include the compiled code and type information.
 
-```bash
-# TypeScript / Node.js
-npm install github:NewBizBot/inboxfound-js
-git clone https://github.com/NewBizBot/inboxfound-ai-tools.git
-cd inboxfound-ai-tools/typescript && npm install && npm run build
+```sh
+# Node.js 18+
+npm install https://github.com/NewBizBot/inboxfound-js/releases/download/v1.0.0/inboxfound-1.0.0.tgz \
+  https://github.com/NewBizBot/inboxfound-ai-tools/releases/download/v1.0.0/inboxfound-ai-tools-1.0.0.tgz
 
 # Python 3.10+
-pip install git+https://github.com/NewBizBot/inboxfound-python.git
-pip install "git+https://github.com/NewBizBot/inboxfound-ai-tools.git#subdirectory=python"
+python -m pip install https://github.com/NewBizBot/inboxfound-python/releases/download/v1.0.0/inboxfound-1.0.0-py3-none-any.whl \
+  https://github.com/NewBizBot/inboxfound-ai-tools/releases/download/v1.0.0/inboxfound_ai_tools-1.0.0-py3-none-any.whl
 ```
 
----
+Try the [TypeScript example](./typescript/README.md) or [Python example](./python/README.md) offline. For live checks, [create a scoped API key](https://inboxfound.com/app/keys) and set `INBOXFOUND_API_KEY` in your server environment.
 
 ## Quick Copy-Paste Snippets
 

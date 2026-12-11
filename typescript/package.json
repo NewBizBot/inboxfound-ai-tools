@@ -2,9 +2,9 @@
   "name": "inboxfound-ai-tools",
   "version": "1.0.0",
   "private": false,
-  "description": "Official framework-native AI agent tool adapters for InboxFound (Vercel AI SDK, OpenAI Agents SDK / Responses API, LangChain.js, Anthropic Claude SDK).",
+  "description": "Give AI agents tools for work email lookup, verification and catch-all checks with OpenAI, Vercel AI SDK, LangChain and Claude.",
   "license": "MIT",
-  "author": "NewBizBot, Inc. <jarvis@newbizbot.ai>",
+  "author": "NewBizBot, Inc.",
   "type": "module",
   "engines": {
     "node": ">=18.0.0"
@@ -41,7 +41,8 @@
   "files": [
     "dist",
     "examples",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "keywords": [
     "inboxfound",
@@ -55,21 +56,21 @@
     "email-verification",
     "catch-all"
   ],
-  "homepage": "https://inboxfound.com/integrations/sdk",
+  "homepage": "https://inboxfound.com/guides/ai-agent-email-enrichment",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/NewBizBot/inboxfound-ai-tools.git",
     "directory": "typescript"
   },
   "bugs": {
-    "url": "https://github.com/NewBizBot/inboxfound-ai-tools/issues",
-    "email": "jarvis@newbizbot.ai"
+    "url": "https://github.com/NewBizBot/inboxfound-ai-tools/issues"
   },
   "scripts": {
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "build": "tsc -p tsconfig.build.json",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "prepack": "npm run build"
   },
   "dependencies": {
     "zod": "^3.24.2"
