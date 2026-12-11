@@ -155,19 +155,6 @@ See [`mcp/`](./mcp/README.md) for Cursor (`.cursor/mcp.json`), Claude Desktop, a
 
 ---
 
-## Verified Catch-All Benchmark (December 11, 2026)
-
-Live blind production benchmark across **246 jobs** (176 confirmed SMTP catch-all & enterprise-gateway targets + 70 blind fabricated nonexistent negative controls on the exact same domains, 100.0% completion, zero paid third-party vendor calls):
-
-| Mail Stack (Confirmed SMTP Catch-All / Gateway) | Real Sample | Resolved `valid` | Unresolved (`$0.00` billed) | Blind Control FP Rate |
-|---|---:|---:|---:|---:|
-| **Google Workspace** (SMTP catch-all) | 60 | **59 / 60 (98.3%)** | 1 (`catch_all`) | **0 / 20 (0.0%)** |
-| **Microsoft 365** (SMTP catch-all) | 39 | **37 / 39 (94.9%)** | 2 (`catch_all`) | **0 / 20 (0.0%)** |
-| **Enterprise Gateways** (Proofpoint / Barracuda / Mimecast) | 40 | **39 / 40 (97.5%)** | 1 (`unknown`) | **0 / 15 (0.0%)** |
-| **Custom MX** (GWS/M365-backed) | 15 | **15 / 15 (100.0%)** | 0 | **0 / 15 (0.0%)** |
-| **Opaque Self-Hosted Catch-All** | 12 | 0 / 12 (0.0%) | 12 (`$0.00` — refuses to guess) | *(same 15 controls)* |
-| **Blind Fabricated Negative Controls** | **70** | **0 false positives** | **69 held + 1 `invalid`** | **0 / 70 (0.0%)** |
-
 ### Transparent Pay-for-Answers Pricing
 
 | Operation | Billed Outcome | Price | Unresolved / Failed |
