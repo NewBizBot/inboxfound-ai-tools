@@ -46,6 +46,23 @@ Every TypeScript and Python adapter exposes the same 4 canonical, LLM-ergonomic 
 
 ---
 
+## Installation
+
+Install the SDK and this tool pack directly from GitHub (npm/PyPI v1.0.0 publishing coming next):
+
+```bash
+# TypeScript / Node.js
+npm install github:NewBizBot/inboxfound-js
+git clone https://github.com/NewBizBot/inboxfound-ai-tools.git
+cd inboxfound-ai-tools/typescript && npm install && npm run build
+
+# Python 3.10+
+pip install git+https://github.com/NewBizBot/inboxfound-python.git
+pip install "git+https://github.com/NewBizBot/inboxfound-ai-tools.git#subdirectory=python"
+```
+
+---
+
 ## Quick Copy-Paste Snippets
 
 ### TypeScript — Vercel AI SDK
