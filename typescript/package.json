@@ -1,0 +1,90 @@
+{
+  "name": "inboxfound-ai-tools",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Official framework-native AI agent tool adapters for InboxFound (Vercel AI SDK, OpenAI Agents SDK / Responses API, LangChain.js, Anthropic Claude SDK).",
+  "license": "MIT",
+  "author": "NewBizBot, Inc. <jarvis@newbizbot.ai>",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./schemas": {
+      "types": "./dist/schemas.d.ts",
+      "import": "./dist/schemas.js"
+    },
+    "./vercel-ai": {
+      "types": "./dist/vercel-ai.d.ts",
+      "import": "./dist/vercel-ai.js"
+    },
+    "./openai-agents": {
+      "types": "./dist/openai-agents.d.ts",
+      "import": "./dist/openai-agents.js"
+    },
+    "./langchain": {
+      "types": "./dist/langchain.d.ts",
+      "import": "./dist/langchain.js"
+    },
+    "./anthropic-claude": {
+      "types": "./dist/anthropic-claude.d.ts",
+      "import": "./dist/anthropic-claude.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "examples",
+    "README.md"
+  ],
+  "keywords": [
+    "inboxfound",
+    "ai-agents",
+    "vercel-ai-sdk",
+    "openai-agents",
+    "langchain",
+    "anthropic",
+    "claude",
+    "email-finder",
+    "email-verification",
+    "catch-all"
+  ],
+  "homepage": "https://inboxfound.com/integrations/sdk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NewBizBot/inboxfound-ai-tools.git",
+    "directory": "typescript"
+  },
+  "bugs": {
+    "url": "https://github.com/NewBizBot/inboxfound-ai-tools/issues",
+    "email": "jarvis@newbizbot.ai"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "zod": "^3.24.2"
+  },
+  "peerDependencies": {
+    "inboxfound": ">=1.0.0"
+  },
+  "peerDependenciesMeta": {
+    "inboxfound": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2",
+    "vitest": "^3.2.7"
+  }
+}

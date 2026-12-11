@@ -1,0 +1,7 @@
+# Copy into ~/.codex/config.toml (or run:
+#   codex mcp add inboxfound --url https://inboxfound.com/api/mcp
+#   codex mcp login inboxfound
+# )
+
+[mcp_servers.inboxfound]
+url = "https://inboxfound.com/api/mcp"

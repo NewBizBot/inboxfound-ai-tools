@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "inboxfound": {
+      "type": "http",
+      "url": "https://inboxfound.com/api/mcp"
+    }
+  }
+}

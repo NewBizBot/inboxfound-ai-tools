@@ -1,0 +1,63 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "inboxfound-ai-tools"
+version = "1.0.0"
+description = "Official zero-mandatory-dependency Python AI agent tool adapters for InboxFound (OpenAI Agents SDK, LangChain, CrewAI, Anthropic Claude)."
+readme = "../README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "NewBizBot, Inc.", email = "jarvis@newbizbot.ai" },
+]
+maintainers = [
+  { name = "NewBizBot, Inc.", email = "jarvis@newbizbot.ai" },
+]
+keywords = [
+  "inboxfound",
+  "ai-agents",
+  "openai-agents",
+  "langchain",
+  "crewai",
+  "anthropic",
+  "claude",
+  "email-finder",
+  "email-verification",
+  "catch-all",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+inboxfound = ["inboxfound>=1.0.0"]
+openai-agents = ["openai-agents>=0.0.15"]
+langchain = ["langchain-core>=0.3.0"]
+crewai = ["crewai>=0.80.0"]
+anthropic = ["anthropic>=0.40.0"]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Homepage = "https://inboxfound.com/integrations/sdk"
+Documentation = "https://docs.inboxfound.com"
+Repository = "https://github.com/NewBizBot/inboxfound-ai-tools"
+Issues = "https://github.com/NewBizBot/inboxfound-ai-tools/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["inboxfound_ai_tools"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
