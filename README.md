@@ -52,7 +52,7 @@ Install both the SDK and the matching adapters in your project. These versioned 
 
 ```sh
 # Node.js 18+
-npm install https://github.com/NewBizBot/inboxfound-js/releases/download/v1.0.0/inboxfound-1.0.0.tgz \
+npm install --allow-remote=root --ignore-scripts https://github.com/NewBizBot/inboxfound-js/releases/download/v1.0.0/inboxfound-1.0.0.tgz \
   https://github.com/NewBizBot/inboxfound-ai-tools/releases/download/v1.0.0/inboxfound-ai-tools-1.0.0.tgz
 
 # Python 3.10+

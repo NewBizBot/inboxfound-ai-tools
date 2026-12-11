@@ -3,7 +3,7 @@
 Give your agent four tools to find work emails, verify mailboxes, recheck catch-all results and inspect the available balance. Use them with the OpenAI Responses API, OpenAI Agents SDK, Vercel AI SDK, LangChain or Claude.
 
 ```sh
-npm install https://github.com/NewBizBot/inboxfound-js/releases/download/v1.0.0/inboxfound-1.0.0.tgz \
+npm install --allow-remote=root --ignore-scripts https://github.com/NewBizBot/inboxfound-js/releases/download/v1.0.0/inboxfound-1.0.0.tgz \
   https://github.com/NewBizBot/inboxfound-ai-tools/releases/download/v1.0.0/inboxfound-ai-tools-1.0.0.tgz
 ```
 
