@@ -8,6 +8,18 @@ Documentation: [docs.inboxfound.com](https://docs.inboxfound.com) · SDK Portal:
 
 ---
 
+## Install the InboxFound skill
+
+Use [the InboxFound skill](skills/inboxfound/SKILL.md) in Claude Code, Codex or another compatible agent.
+
+```sh
+npx skills add NewBizBot/inboxfound-ai-tools --skill inboxfound
+```
+
+Try asking “Audit my Apollo CSV locally and show how many catch-all addresses are worth rechecking. Keep the file on my machine.” The Python 3.10+ preview also reads ZeroBounce and MillionVerifier exports. It requires no API key.
+
+For live checks, connect [InboxFound MCP](mcp/README.md) and confirm the spend. You can also [create an aggregate report in the browser](https://inboxfound.com/tools/catch-all-email-recovery?utm_source=github&utm_medium=skill).
+
 ## Hosted OAuth 2.1 MCP vs. Direct SDK Tool Pack
 
 | Use Case | Recommended Path | Why |

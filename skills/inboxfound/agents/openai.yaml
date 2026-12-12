@@ -1,0 +1,4 @@
+interface:
+  display_name: "InboxFound"
+  short_description: "Find work emails and recheck unresolved CSV rows"
+  default_prompt: "Use $inboxfound to preview unresolved emails in my CSV locally before starting any live checks."
