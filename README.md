@@ -8,6 +8,10 @@ Documentation: [docs.inboxfound.com](https://docs.inboxfound.com) · SDK Portal:
 
 ---
 
+## Try the CSV audit
+
+[Open in Google Colab](https://colab.research.google.com/github/NewBizBot/inboxfound-ai-tools/blob/main/notebooks/InboxFound_CSV_Audit.ipynb) or [inspect the notebook](notebooks/InboxFound_CSV_Audit.ipynb). Run all cells with synthetic data first. The notebook estimates costs and filters Apollo, ZeroBounce, MillionVerifier and generic CSV exports without an API key. Colab uploads go to a Google-hosted runtime. Use the local skill below to keep data on your machine.
+
 ## Install the InboxFound skill
 
 Use [the InboxFound skill](skills/inboxfound/SKILL.md) in Claude Code, Codex or another compatible agent.
