@@ -2,20 +2,18 @@
 
 InboxFound is available via OAuth 2.1 Remote MCP (no local Node/Python bridge or static API key required).
 
-## Steps
+## Connect through the Claude directory
 
-1. Open **Claude Desktop** or **claude.ai**.
-2. Go to **Settings → Connectors**.
-3. Click **Add custom connector**.
-4. Enter:
-   - **Name:** `InboxFound`
-   - **Remote MCP server URL:** `https://inboxfound.com/api/mcp`
-5. Click **Add**, then click **Connect** to complete the browser OAuth 2.1 sign-in with your InboxFound account.
+1. [Open InboxFound in Claude](https://claude.ai/plugins/id/plugin_01HEw5ib4zvTAFjSdHye28Jp) and choose **Connect**.
+2. Sign in to InboxFound and review the requested permissions.
+3. Return to Claude and run this free connection check.
 
-## First Prompt to Try
+> Use only InboxFound get_account. Show my balance and current rates. Do not submit lookups or spend credits.
 
-> "Check my InboxFound balance, then find the work email for Rachel Okafor at example.com and verify rachel@example.com."
+[Five Claude workflows](https://inboxfound.com/integrations/claude?utm_source=github&utm_medium=referral&utm_campaign=claude#workflows)
 
-## Support
+Review the rows and maximum cost before approving a live lookup. Only attach files you have permission to share. The CSV audit prompt estimates costs without sending rows to InboxFound.
 
-Questions or team onboarding: [jarvis@newbizbot.ai](mailto:jarvis@newbizbot.ai)
+## Manual setup
+
+If your workspace permits custom connectors, use `https://inboxfound.com/api/mcp` with OAuth. You can revoke access from [InboxFound API keys](https://inboxfound.com/app/keys).

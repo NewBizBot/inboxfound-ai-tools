@@ -10,6 +10,8 @@ It implements **Streamable HTTP (`2025-11-25`)** with **OAuth 2.1** (PKCE S256, 
 
 ## Choose Your Client
 
+[Connect to Claude](https://claude.ai/plugins/id/plugin_01HEw5ib4zvTAFjSdHye28Jp) · [Five Claude workflows](https://inboxfound.com/integrations/claude?utm_source=github&utm_medium=referral&utm_campaign=claude#workflows)
+
 | Client | Config / Quickstart | Setup Time |
 |---|---|---|
 | **Claude Code** | [`claude-code.json`](./claude-code.json) or CLI command below | ~15 seconds |
