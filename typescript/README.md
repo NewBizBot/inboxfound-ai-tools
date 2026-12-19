@@ -26,3 +26,9 @@ console.log(result);
 For live checks, [create a scoped API key](https://inboxfound.com/app/keys) and set `INBOXFOUND_API_KEY` on your server. Call `inboxfound_check_balance` before processing a list. A qualified find costs $0.008 and a valid or invalid verification costs $0.002. Unresolved catch-alls cost $0.
 
 [Framework examples](https://github.com/NewBizBot/inboxfound-ai-tools/tree/main/typescript/examples) · [Agent guide](https://inboxfound.com/guides/ai-agent-email-enrichment?utm_source=github&utm_medium=package&utm_campaign=ai_tools) · [Get started](https://inboxfound.com/sign-up?utm_source=github&utm_medium=package&utm_campaign=ai_tools)
+
+## Local development with Bun 1.5
+
+Use `bun install --frozen-lockfile --linker hoisted --ignore-scripts` for development. Keep the npm lockfile for Node workflows. After changing dependencies with npm, regenerate `bun.lock` with `bun pm migrate --force` and commit both lockfiles.
+
+Run `npm test` for isolated Bun tests or `npm run test:vitest` for Node compatibility. Use `bun run format` to format source files.

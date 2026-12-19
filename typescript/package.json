@@ -68,7 +68,9 @@
   "scripts": {
     "typecheck": "bun check --no-script --threads=2 -p tsconfig.json",
     "build": "tsc -p tsconfig.build.json",
-    "test": "vitest run",
+    "format": "bun fmt --no-script src tests",
+    "test:vitest": "vitest run",
+    "test": "bun test --isolate --max-concurrency=1 ./tests/",
     "test:watch": "vitest",
     "prepack": "npm run build"
   },
