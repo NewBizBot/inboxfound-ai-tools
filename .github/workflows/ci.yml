@@ -24,12 +24,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: ${{ matrix.node }}
-          cache: npm
-          cache-dependency-path: typescript/package-lock.json
-      - run: npm ci
+      - run: bun install --frozen-lockfile --linker hoisted --ignore-scripts
       - run: npm run typecheck
       - run: npm run build
       - run: npm test
+      - run: npm run test:vitest
       - name: Install and import the published layout
         run: |
           package=$(npm pack --silent --pack-destination "$RUNNER_TEMP")
