@@ -66,7 +66,7 @@
     "url": "https://github.com/NewBizBot/inboxfound-ai-tools/issues"
   },
   "scripts": {
-    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "typecheck": "bun check --no-script --threads=2 -p tsconfig.json",
     "build": "tsc -p tsconfig.build.json",
     "test": "vitest run",
     "test:watch": "vitest",
